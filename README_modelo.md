@@ -1,17 +1,17 @@
 # Dados do Aluno
 
-- **Nome:**  
-- **Número:**  
-- **Turma:**  
+- **Nome: Miguel Martins**  
+- **Número: 22504050**  
+- **Turma: Videojogos**  
 
 ---
 
 ## Alterações realizadas
 
-(Descreve brevemente as alterações feitas neste repositório.)
+Adicionei os meus dados.
 
 ---
 
 ## Observações (opcional)
 
-(Podes deixar aqui algum comentário sobre o processo, dificuldades ou observações relevantes.)
+(Podes deixar aqui algum comentário sobre o processo, dificuldades ou observações relevantes.) Nope.avi
